@@ -1,4 +1,3 @@
-// src/services/events.ts
 import { addDoc, arrayRemove, arrayUnion, collection, doc, getDoc, getDocs, orderBy, query, serverTimestamp, updateDoc } from "firebase/firestore";
 import { db } from "./firebase";
 
@@ -6,7 +5,7 @@ export type EventItem = {
   id?: string;
   title: string;
   description: string;
-  date: any; // Firestore Timestamp or ISO string
+  date: any;
   location?: string;
   organizerId?: string;
   attendees?: string[]; 
@@ -25,8 +24,7 @@ export async function createEvent(event: EventItem) {
 }
 
 export async function listEvents(limit = 50) {
-  // lista ordenada por fecha (si guardas date como timestamp)
-  const q = query(eventsCol, orderBy("date"), );
+    const q = query(eventsCol, orderBy("date"), );
   const snap = await getDocs(q);
   const items: EventItem[] = snap.docs.map((d) => ({ id: d.id, ...(d.data() as any) }));
   return items;

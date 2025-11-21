@@ -1,4 +1,3 @@
-// src/screens/EventDetailScreen.tsx
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import React, { useEffect, useState } from "react";
 import { Alert, Button, StyleSheet, Text, View } from "react-native";

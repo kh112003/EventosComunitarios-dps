@@ -1,9 +1,7 @@
-// src/services/firebase.ts
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
-// REEMPLAZA con tus credenciales
 const firebaseConfig = {
   apiKey: "<REPLACE_API_KEY>",
   authDomain: "<REPLACE_AUTH_DOMAIN>",

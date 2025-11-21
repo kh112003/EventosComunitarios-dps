@@ -1,4 +1,3 @@
-// src/screens/EventCreateScreen.tsx
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import React, { useState } from "react";
 import { Alert, Button, StyleSheet, Text, TextInput, View } from "react-native";
@@ -20,7 +19,7 @@ const EventCreateScreen: React.FC<Props> = ({ navigation }) => {
       await createEvent({
         title,
         description,
-        date, // ideal: convertir a Timestamp
+        date,
         organizerId: uid,
       } as any);
       Alert.alert("Creado", "Evento creado correctamente.");

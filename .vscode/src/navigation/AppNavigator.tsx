@@ -4,7 +4,9 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 
 import LoginScreen from "../screens/LoginScreen";
 
+import AdminPanelScreen from "../screens/AdminPanelScreen";
 
+import MyEventScreen from "../screens/MyEventScreen";
 
 import RegisterScreen from "../screens/RegisterScreen";
 
@@ -62,7 +64,7 @@ const AppNavigator: React.FC = () => {
 
   
 
-  if (checking) return null; // o un splash simple 
+  if (checking) return null; 
 
   
 
@@ -92,6 +94,11 @@ const AppNavigator: React.FC = () => {
 
           <Stack.Screen name="Profile" component={ProfileScreen} options={{ title: "Perfil" }} /> 
 
+          <Stack.Screen name="AdminPanel" component={AdminPanelScreen} />
+          
+          <Stack.Screen name="MyEvents" component={MyEventScreen} />
+
+          
         </> 
 
       )} 

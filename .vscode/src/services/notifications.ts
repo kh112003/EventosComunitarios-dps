@@ -1,4 +1,3 @@
-// src/services/notifications.ts
 import * as Device from "expo-device";
 import * as Notifications from "expo-notifications";
 
@@ -16,7 +15,6 @@ export async function registerForPushNotificationsAsync() {
       return null;
     }
     token = (await Notifications.getExpoPushTokenAsync()).data;
-    // guardar token en Firestore en users/<uid> si hace falta
     return token;
   } else {
     alert("Usá un dispositivo físico para notificaciones push.");

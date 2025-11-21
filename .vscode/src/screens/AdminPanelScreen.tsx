@@ -1,8 +1,10 @@
-// src/screens/AdminPanelScreen.tsx
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
+import { deleteDoc, doc } from "firebase/firestore";
 import React, { useEffect, useState } from "react";
 import { ActivityIndicator, Alert, FlatList, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { RootStackParamList } from "../navigation/AppNavigator";
+import { EventItem, listEvents } from "../services/events";
+import { db } from "../services/firebase";
 export async function deleteEvent(eventId: string) {
   const d = doc(db, "events", eventId);
   await deleteDoc(d);
